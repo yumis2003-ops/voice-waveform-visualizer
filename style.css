@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --brand-green: #00ed64;
+  --primary-deep: #00b545;
+  --primary-pressed: #008c34;
+  --on-primary: #001e2b;
+  
+  --brand-teal-deep: #001e2b;
+  --canvas-dark: #001e2b;
+  --on-dark: #ffffff;
+  
+  --hairline-dark: #1c2d38;
+  --muted: #a8b3bc;
+  
+  --font-family: 'Euclid Circular A', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--brand-teal-deep);
+  color: var(--on-dark);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.hero-band {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  width: 100%;
+  padding: 120px 32px;
+  position: relative;
+}
+
+.container {
+  text-align: center;
+  z-index: 10;
+  margin-bottom: 64px;
+}
+
+.hero-title {
+  font-size: 72px;
+  font-weight: 500;
+  line-height: 1.10;
+  letter-spacing: -1.5px;
+  margin-bottom: 16px;
+  color: var(--on-dark);
+}
+
+.subtitle {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.50;
+  margin-bottom: 32px;
+  color: var(--muted);
+}
+
+.button-primary {
+  background-color: var(--brand-green);
+  color: var(--on-primary);
+  font-family: var(--font-family);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.30;
+  border-radius: 9999px;
+  padding: 10px 22px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  display: inline-block;
+}
+
+.button-primary:hover {
+  background-color: var(--primary-deep);
+}
+
+.button-primary:active {
+  background-color: var(--primary-pressed);
+  transform: scale(0.98);
+}
+
+.canvas-container {
+  width: 100%;
+  max-width: 1024px;
+  height: 400px;
+  background-color: var(--canvas-dark);
+  border-radius: 12px;
+  box-shadow: 0px 12px 24px -4px rgba(0, 30, 43, 0.5);
+  overflow: hidden;
+  position: relative;
+  border: 1px solid var(--hairline-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 48px;
+  }
+  .canvas-container {
+    height: 300px;
+  }
+}
